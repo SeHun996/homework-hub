@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T13:24:10.297Z",
+  "updated": "2026-11-29T02:25:13.199Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,23 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mx17vb5s_v6p7",
+      "className": "【张老师】周日 09:00 C++班级",
+      "classId": "class_mw1vwr15_h1xm59",
+      "target": "全班",
+      "targetSnapshot": [
+        "戴辰昊"
+      ],
+      "date": "2026-11-29",
+      "lessonDate": "2026-11-29",
+      "dueDate": "2026-12-06",
+      "items": [
+        "完成团队题单题目：Y1873 [NOIP 2012 提高组 T5] 借教室、P3314 [Poetize6] IncDec Sequence 增减序列"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mx0fyvtf_9j2w",
       "className": "【张老师】周六 19:00 C++班级",
