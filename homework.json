@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:36:31.662Z",
+  "updated": "2026-12-05T10:57:06.977Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,23 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxaaspb0_uomf",
+      "className": "【张老师】周六 14:30 Python班级",
+      "classId": "class_mw1vwr15_l8gkx4",
+      "target": "林瑾浩",
+      "targetSnapshot": [
+        "林瑾浩"
+      ],
+      "date": "2026-12-05",
+      "lessonDate": "2026-12-05",
+      "dueDate": "2026-12-12",
+      "items": [
+        "完成赛考中心-》我的练习-》《特工密语大全》隐藏任务编程题全部题目"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mxa3mqxg_7gdr",
       "className": "【张老师】周六 10:30 GESPC++3级班级",
