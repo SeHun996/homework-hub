@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:30:16.979Z",
+  "updated": "2026-12-05T07:36:31.662Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,44 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxa3mqxg_7gdr",
+      "className": "【张老师】周六 10:30 GESPC++3级班级",
+      "classId": "class_mw4w433u_k05g6w",
+      "target": "全班",
+      "targetSnapshot": [
+        "叶奕辰【GESP C++3级集训】",
+        "郭梓辰【GESP C++3级集训】",
+        "郑黄岩【GESP C++3级集训】"
+      ],
+      "date": "2026-12-05",
+      "lessonDate": "2026-12-05",
+      "dueDate": "2026-12-12",
+      "items": [
+        "完成信奥专区 → 我的考试中的两套真题试卷练习（包含选择题和判断题）",
+        "完成今日课程《数组专项》所有题目的代码补充，相关知识点及题目均已讲解完毕"
+      ],
+      "link": "",
+      "extensions": {}
+    },
+    {
+      "id": "hw_mxa3j6f0_ujyl",
+      "className": "【张老师】周六 09:00 C++班级",
+      "classId": "class_mw1vwr15_nqstof",
+      "target": "全班",
+      "targetSnapshot": [
+        "郭梓辰",
+        "郑杰琨"
+      ],
+      "date": "2026-12-05",
+      "lessonDate": "2026-12-05",
+      "dueDate": "2026-12-12",
+      "items": [
+        "完成赛考中心 → 团队题单 → 课堂题目中的6道题目重做。以上题目均已在课堂上讲解，并完成实操练习过。"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mx1u9l1r_2h1m",
       "className": "【张老师】周日 19:00 C++班级",
