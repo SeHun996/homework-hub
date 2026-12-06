@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:08:02.298Z",
+  "updated": "2026-12-06T02:20:06.866Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,23 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxb7rm3q_jcl7",
+      "className": "【张老师】周日 09:00 C++班级",
+      "classId": "class_mw1vwr15_h1xm59",
+      "target": "全班",
+      "targetSnapshot": [
+        "戴辰昊"
+      ],
+      "date": "2026-12-06",
+      "lessonDate": "2026-12-06",
+      "dueDate": "2026-12-13",
+      "items": [
+        "完成团队题单题目：P3208 [USACO11NOV] Cow Lineup S 牛群排列 S、 P3140 天际线"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mxadec8y_6rp0",
       "className": "【张老师】周六 19:00 C++班级",
