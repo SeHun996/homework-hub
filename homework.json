@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:58:13.236Z",
+  "updated": "2026-12-06T08:38:10.289Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -52,21 +52,18 @@
   },
   "homework": [
     {
-      "id": "hw_mxbjuh3y_qfdf",
-      "className": "【张老师】周日 14:30 C++班级",
-      "classId": "class_mw1vwr15_4dcqm2",
-      "target": "全班",
+      "id": "hw_mxbl9wa4_olga",
+      "className": "【张老师】周日 10:30  C++班级",
+      "classId": "class_mw1vwr15_3a1bvk",
+      "target": "李兴凯",
       "targetSnapshot": [
-        "林楷哲",
-        "徐林暄"
+        "李兴凯"
       ],
       "date": "2026-12-06",
       "lessonDate": "2026-12-06",
       "dueDate": "2026-12-13",
       "items": [
-        "补完随堂强化题目",
-        "完成课后挑战剩余题目",
-        "如果想进步，可以接着完成团队题单--》while 循环题单里的题目"
+        "完成信奥专区 → 我的考试中的两套真题试卷练习（包含选择题和判断题）"
       ],
       "link": "",
       "extensions": {}
