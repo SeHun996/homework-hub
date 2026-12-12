@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:38:10.289Z",
+  "updated": "2026-12-12T02:15:40.565Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,25 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxjs943h_c6z0",
+      "className": "【张老师】周六 09:00 C++班级",
+      "classId": "class_mw1vwr15_nqstof",
+      "target": "全班",
+      "targetSnapshot": [
+        "郭梓辰",
+        "郑杰琨"
+      ],
+      "date": "2026-12-12",
+      "lessonDate": "2026-12-12",
+      "dueDate": "2026-12-19",
+      "items": [
+        "完成赛考中心--》随堂练习--》B-03 《枚举进阶》 随堂强化题目",
+        "完成团队题单--》今日课堂实操2题重做"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mxbl9wa4_olga",
       "className": "【张老师】周日 10:30  C++班级",
