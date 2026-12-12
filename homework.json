@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:15:40.565Z",
+  "updated": "2026-12-12T07:52:22.815Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,45 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxk4a4gt_dbp2",
+      "className": "【张老师】周六 14:30 Python班级",
+      "classId": "class_mw1vwr15_l8gkx4",
+      "target": "全班",
+      "targetSnapshot": [
+        "林瑾浩",
+        "李霈恒"
+      ],
+      "date": "2026-12-12",
+      "lessonDate": "2026-12-12",
+      "dueDate": "2026-12-19",
+      "items": [
+        "完成V-17 《神秘的宝藏》随堂强化题目",
+        "完成课后挑战题目"
+      ],
+      "link": "",
+      "extensions": {}
+    },
+    {
+      "id": "hw_mxk49iiz_cbyi",
+      "className": "【张老师】周六 10:30 GESPC++3级班级",
+      "classId": "class_mw4w433u_k05g6w",
+      "target": "全班",
+      "targetSnapshot": [
+        "叶奕辰【GESP C++3级集训】",
+        "郭梓辰【GESP C++3级集训】",
+        "郑黄岩【GESP C++3级集训】"
+      ],
+      "date": "2026-12-12",
+      "lessonDate": "2026-12-12",
+      "dueDate": "2026-12-19",
+      "items": [
+        "完成信奥专区 → 我的考试中的两套真题试卷练习（包含选择题和判断题）",
+        "完成编程题打卡计划"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mxjs943h_c6z0",
       "className": "【张老师】周六 09:00 C++班级",
