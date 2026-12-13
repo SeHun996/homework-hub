@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:21:03.081Z",
+  "updated": "2026-12-13T06:28:07.305Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,41 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxlgplqs_0q49",
+      "className": "【张老师】周日 10:30  C++班级",
+      "classId": "class_mw1vwr15_3a1bvk",
+      "target": "林楚炫",
+      "targetSnapshot": [
+        "林楚炫"
+      ],
+      "date": "2026-12-13",
+      "lessonDate": "2026-12-13",
+      "dueDate": "2026-12-20",
+      "items": [
+        "重做团队题单--》第9讲 前缀和与差分一 课堂、第9讲 前缀和与差分一 课后题单里涉及本周上课讲解的四道编程题"
+      ],
+      "link": "",
+      "extensions": {}
+    },
+    {
+      "id": "hw_mxlgjgqa_mgk0",
+      "className": "【张老师】周日 10:30  C++班级",
+      "classId": "class_mw1vwr15_3a1bvk",
+      "target": "陈俊羽",
+      "targetSnapshot": [
+        "陈俊羽"
+      ],
+      "date": "2026-12-13",
+      "lessonDate": "2026-12-13",
+      "dueDate": "2026-12-20",
+      "items": [
+        "完成信奥专区 → 我的考试中的两套真题试卷练习（包含选择题和判断题）",
+        "完成GESP编程题等级考试每周打卡计划"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mxlgginy_63pd",
       "className": "【张老师】周日 09:00 C++班级",
