@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:56:33.146Z",
+  "updated": "2026-12-13T10:36:45.267Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,24 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxlpld2u_fzal",
+      "className": "【张老师】周日 10:30  C++班级",
+      "classId": "class_mw1vwr15_3a1bvk",
+      "target": "李兴凯",
+      "targetSnapshot": [
+        "李兴凯"
+      ],
+      "date": "2026-12-13",
+      "lessonDate": "2026-12-13",
+      "dueDate": "2026-12-20",
+      "items": [
+        "完成信奥专区 → 我的考试中的两套真题试卷练习（包含选择题和判断题）",
+        "完成等级考试编程题打卡任务"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mxljvbc9_wlzy",
       "className": "【张老师】周日 14:30 C++班级",
