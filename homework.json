@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:36:45.267Z",
+  "updated": "2026-12-13T13:18:47.505Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,30 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxlvdqpb_ivpf",
+      "className": "【张老师】周日 19:00 C++班级",
+      "classId": "class_mw1vwr15_i0juet",
+      "target": "全班",
+      "targetSnapshot": [
+        "陈靖奇",
+        "黄域轩",
+        "余东霖",
+        "王恺博",
+        "林逸轩",
+        "黄亦博",
+        "林宇杰",
+        "邱颜浠"
+      ],
+      "date": "2026-12-13",
+      "lessonDate": "2026-12-13",
+      "dueDate": "2026-12-20",
+      "items": [
+        "完成团队题单--》第9课 字符类型char题单里的题目"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mxlpld2u_fzal",
       "className": "【张老师】周日 10:30  C++班级",
