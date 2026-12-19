@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:20:30.597Z",
+  "updated": "2026-12-19T12:35:36.692Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,27 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxuehbac_rgmc",
+      "className": "【张老师】周六 10:30 GESPC++3级班级",
+      "classId": "class_mw4w433u_k05g6w",
+      "target": "全班",
+      "targetSnapshot": [
+        "叶奕辰【GESP C++3级集训】",
+        "郭梓辰【GESP C++3级集训】",
+        "郑黄岩【GESP C++3级集训】"
+      ],
+      "date": "2026-12-19",
+      "lessonDate": "2026-12-19",
+      "dueDate": "2026-12-26",
+      "items": [
+        "认真订正202606、202609真题试卷里错误的题目",
+        "完成GESP C++三级考级编程题打卡任务",
+        "认真复习老师提供的三级考前核心知识手册"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mxts8b1u_490m",
       "className": "【张老师】周六 09:00 C++班级",
