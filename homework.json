@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:31:21.189Z",
+  "updated": "2026-12-20T09:34:51.911Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,24 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxvngqdw_d8wh",
+      "className": "【张老师】周日 09:00 C++班级",
+      "classId": "class_mw1vwr15_h1xm59",
+      "target": "全班",
+      "targetSnapshot": [
+        "戴辰昊"
+      ],
+      "date": "2026-12-20",
+      "lessonDate": "2026-12-20",
+      "dueDate": "2026-12-27",
+      "items": [
+        "补做团队题单 P3142 [CEOI 1999] 奇偶博弈 Parity Game题目",
+        "完成团队题单 P3200 快速幂题目"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mxugh0dw_4vid",
       "className": "【张老师】周六 19:00 C++班级",
