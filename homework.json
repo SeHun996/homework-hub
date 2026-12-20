@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:34:51.911Z",
+  "updated": "2026-12-20T09:38:35.306Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,41 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mxvnldh4_6ad6",
+      "className": "【张老师】周日 14:30 C++班级",
+      "classId": "class_mw1vwr15_4dcqm2",
+      "target": "全班",
+      "targetSnapshot": [
+        "林楷哲",
+        "徐林暄"
+      ],
+      "date": "2026-12-20",
+      "lessonDate": "2026-12-20",
+      "dueDate": "2026-12-27",
+      "items": [
+        "完成团队题单--》循环语句题单里的前10题"
+      ],
+      "link": "",
+      "extensions": {}
+    },
+    {
+      "id": "hw_mxvnk756_jqkc",
+      "className": "【张老师】周日 10:30  C++班级",
+      "classId": "class_mw1vwr15_3a1bvk",
+      "target": "林楚炫",
+      "targetSnapshot": [
+        "林楚炫"
+      ],
+      "date": "2026-12-20",
+      "lessonDate": "2026-12-20",
+      "dueDate": "2026-12-27",
+      "items": [
+        "1. 重做团队题单--》第9讲 前缀和与差分一 课后题单里涉及本周上课讲解的三道编程题"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mxvngqdw_d8wh",
       "className": "【张老师】周日 09:00 C++班级",
