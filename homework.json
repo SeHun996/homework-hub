@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:09:09.201Z",
+  "updated": "2026-12-26T07:38:43.244Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,50 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_my43yh9b_7kd5",
+      "className": "【张老师】周六 14:30 Python班级",
+      "classId": "class_mw1vwr15_l8gkx4",
+      "target": "全班",
+      "targetSnapshot": [
+        "林瑾浩",
+        "李霈恒"
+      ],
+      "date": "2026-12-26",
+      "lessonDate": "2026-12-26",
+      "dueDate": "2027-01-02",
+      "items": [
+        "完成课后挑战题目",
+        "完成随堂强化题目"
+      ],
+      "link": "",
+      "extensions": {}
+    },
+    {
+      "id": "hw_my43xpfu_cegy",
+      "className": "【张老师】周日 19:00 C++班级",
+      "classId": "class_mw1vwr15_i0juet",
+      "target": "全班",
+      "targetSnapshot": [
+        "陈靖奇",
+        "黄域轩",
+        "余东霖",
+        "王恺博",
+        "林逸轩",
+        "黄亦博",
+        "林宇杰",
+        "邱颜浠"
+      ],
+      "date": "2026-12-26",
+      "lessonDate": "2026-12-26",
+      "dueDate": "2027-01-02",
+      "items": [
+        "完成课后挑战题目",
+        "完成随堂强化题目"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_my3sksud_9q2x",
       "className": "【张老师】周六 09:00 C++班级",
