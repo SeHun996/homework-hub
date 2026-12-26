@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:38:43.244Z",
+  "updated": "2026-12-26T12:51:01.034Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,24 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_my4f43dl_ssf9",
+      "className": "【张老师】周六 19:00 C++班级",
+      "classId": "class_mw1vwr15_quaefl",
+      "target": "全班",
+      "targetSnapshot": [
+        "李偲菡"
+      ],
+      "date": "2026-12-26",
+      "lessonDate": "2026-12-26",
+      "dueDate": "2027-01-02",
+      "items": [
+        "完成团队题单--》循环语句题单里的前10题",
+        "补做随堂强化题目"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_my43yh9b_7kd5",
       "className": "【张老师】周六 14:30 Python班级",
