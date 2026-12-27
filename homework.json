@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:51:01.034Z",
+  "updated": "2026-12-27T06:26:44.886Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,31 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_my5gtryo_twva",
+      "className": "【张老师】周日 10:30  C++班级",
+      "classId": "class_mw1vwr15_3a1bvk",
+      "target": [
+        "郑黄岩",
+        "叶奕辰",
+        "林楚炫",
+        "陈俊羽"
+      ],
+      "targetSnapshot": [
+        "郑黄岩",
+        "叶奕辰",
+        "林楚炫",
+        "陈俊羽"
+      ],
+      "date": "2026-12-27",
+      "lessonDate": "2026-12-27",
+      "dueDate": "2027-01-03",
+      "items": [
+        "完成课后题目P3392 [USACO18JAN] 救生员 Lifeguards B、P7454 [USACO21DEC] 空气染色 Air Cownditioning B"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_my4f43dl_ssf9",
       "className": "【张老师】周六 19:00 C++班级",
