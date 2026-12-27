@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:26:44.886Z",
+  "updated": "2026-12-27T07:57:06.093Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -51,6 +51,25 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_my5k1ydo_qt7g",
+      "className": "【张老师】周日 14:30 C++班级",
+      "classId": "class_mw1vwr15_4dcqm2",
+      "target": "全班",
+      "targetSnapshot": [
+        "林楷哲",
+        "徐林暄"
+      ],
+      "date": "2026-12-27",
+      "lessonDate": "2026-12-27",
+      "dueDate": "2027-01-03",
+      "items": [
+        "完成随堂强化题目",
+        "完成课后挑战题目"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_my5gtryo_twva",
       "className": "【张老师】周日 10:30  C++班级",
