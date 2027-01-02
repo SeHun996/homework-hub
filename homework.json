@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:17:41.152Z",
+  "updated": "2027-01-02T01:07:37.579Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -48,6 +48,18 @@
     "【张老师】退课或者停课学员班级": [
       "黄皓冉",
       "廖宇枫"
+    ],
+    "【张老师】周六 10:30 Python班级": [
+      "许辅宸",
+      "王冰凡"
+    ],
+    "【张老师】周六 16:00 Python班级": [
+      "林晨妍",
+      "郑安赫",
+      "黄雯珏",
+      "方炜宣",
+      "林静宜",
+      "林静悠"
     ]
   },
   "homework": [
@@ -2398,7 +2410,9 @@
     "【张老师】周六 19:00 C++班级": "class_mw1vwr15_quaefl",
     "【张老师】周日 09:00 C++班级": "class_mw1vwr15_h1xm59",
     "【张老师】周六 10:30 GESPC++3级班级": "class_mw4w433u_k05g6w",
-    "【张老师】退课或者停课学员班级": "class_mwq1oqle_m01act"
+    "【张老师】退课或者停课学员班级": "class_mwq1oqle_m01act",
+    "【张老师】周六 10:30 Python班级": "class_mydq0gv6_3094d8",
+    "【张老师】周六 16:00 Python班级": "class_mydq15ql_kpifv2"
   },
   "classAliases": {},
   "studentIds": {
@@ -2433,6 +2447,14 @@
     "倪国轩": "student_mw1w8dux_orebod",
     "叶奕辰【GESP C++3级集训】": "student_mw4w4mqc_jexpx6",
     "郭梓辰【GESP C++3级集训】": "student_mw4w64sz_8qcxj4",
-    "郑黄岩【GESP C++3级集训】": "student_mwg9wu0e_tzticq"
+    "郑黄岩【GESP C++3级集训】": "student_mwg9wu0e_tzticq",
+    "许辅宸": "student_mydq0pux_n00q6f",
+    "王冰凡": "student_mydq0t35_eblmsc",
+    "林晨妍": "student_mydq1egy_gqjkr4",
+    "郑安赫": "student_mydq1m3d_b6j7gp",
+    "黄雯珏": "student_mydq1usg_u43lse",
+    "方炜宣": "student_mydq212p_umxzbo",
+    "林静宜": "student_mydq28xe_3tynr2",
+    "林静悠": "student_mydq2dvc_uod5po"
   }
 }
