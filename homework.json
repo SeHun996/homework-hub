@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:31:12.759Z",
+  "updated": "2027-01-02T08:47:02.028Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -59,7 +59,9 @@
       "黄雯珏",
       "方炜宣",
       "林静宜",
-      "林静悠"
+      "林静悠",
+      "苏钇诺",
+      "林汐月"
     ]
   },
   "homework": [
@@ -2489,6 +2491,8 @@
     "黄雯珏": "student_mydq1usg_u43lse",
     "方炜宣": "student_mydq212p_umxzbo",
     "林静宜": "student_mydq28xe_3tynr2",
-    "林静悠": "student_mydq2dvc_uod5po"
+    "林静悠": "student_mydq2dvc_uod5po",
+    "苏钇诺": "student_mye6h78u_inxqt8",
+    "林汐月": "student_mye6hanb_pupw0h"
   }
 }
