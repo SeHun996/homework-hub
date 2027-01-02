@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:24:47.215Z",
+  "updated": "2027-01-02T06:31:12.759Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -63,6 +63,23 @@
     ]
   },
   "homework": [
+    {
+      "id": "hw_mye1mmlh_o0ut",
+      "className": "【张老师】周六 10:30 Python班级",
+      "classId": "class_mydq0gv6_3094d8",
+      "target": "许辅宸",
+      "targetSnapshot": [
+        "许辅宸"
+      ],
+      "date": "2027-01-02",
+      "lessonDate": "2027-01-02",
+      "dueDate": "2027-01-09",
+      "items": [
+        "完成团队题单--》求极差、打分这两题"
+      ],
+      "link": "",
+      "extensions": {}
+    },
     {
       "id": "hw_mydstmvu_y03f",
       "className": "【张老师】周六 09:00 C++班级",
