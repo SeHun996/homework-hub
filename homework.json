@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T09:31:51.896Z",
+  "updated": "2027-01-02T10:21:21.037Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -66,32 +66,18 @@
   },
   "homework": [
     {
-      "id": "hw_mye82xqh_106u",
-      "className": "【张老师】周六 16:00 Python班级",
-      "classId": "class_mydq15ql_kpifv2",
-      "target": [
-        "林晨妍",
-        "黄雯珏",
-        "方炜宣",
-        "林静宜",
-        "林静悠",
-        "苏钇诺",
-        "林汐月"
-      ],
+      "id": "hw_mye9ujua_j0uz",
+      "className": "【张老师】周六 14:30 Python班级",
+      "classId": "class_mw1vwr15_l8gkx4",
+      "target": "林瑾浩",
       "targetSnapshot": [
-        "林晨妍",
-        "黄雯珏",
-        "方炜宣",
-        "林静宜",
-        "林静悠",
-        "苏钇诺",
-        "林汐月"
+        "林瑾浩"
       ],
       "date": "2027-01-02",
       "lessonDate": "2027-01-02",
       "dueDate": "2027-01-09",
       "items": [
-        "完成赛考中心--》随堂强化题目"
+        "完成团队题单--》小玉在游泳、找最小值、求极差、分类平均这四题"
       ],
       "link": "",
       "extensions": {}
