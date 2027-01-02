@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:30:44.046Z",
+  "updated": "2027-01-02T12:43:45.012Z",
   "roster": {
     "【张老师】周六 09:00 C++班级": [
       "郭梓辰",
@@ -66,30 +66,19 @@
   },
   "homework": [
     {
-      "id": "hw_myea6f0l_0v6i",
-      "className": "【张老师】周六 16:00 Python班级",
-      "classId": "class_mydq15ql_kpifv2",
-      "target": [
-        "林晨妍",
-        "方炜宣",
-        "林静宜",
-        "林静悠",
-        "苏钇诺",
-        "林汐月"
-      ],
+      "id": "hw_myeexp3s_xo10",
+      "className": "【张老师】周六 19:00 C++班级",
+      "classId": "class_mw1vwr15_quaefl",
+      "target": "全班",
       "targetSnapshot": [
-        "林晨妍",
-        "方炜宣",
-        "林静宜",
-        "林静悠",
-        "苏钇诺",
-        "林汐月"
+        "李偲菡"
       ],
       "date": "2027-01-02",
       "lessonDate": "2027-01-02",
       "dueDate": "2027-01-09",
       "items": [
-        "完成赛考中心--》随堂强化题目"
+        "补做随堂强化题目",
+        "完成课后挑战题目"
       ],
       "link": "",
       "extensions": {}
